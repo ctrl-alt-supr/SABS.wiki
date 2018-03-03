@@ -4,6 +4,7 @@
         <ul>
             <li>[[Event Note-Tags|Event Notetags]]</li>
             <li>[[Skill Note-Tags|Skill Notetags]]</li>
+            <li>[[Enemy Note-Tags|Enemy Notetags]]</li>
             <li>[[Item Note-Tags|Item Notetags]]</li>
             <li>[[Spawn Note-Tags|Spawn Notetags]]</li>
         </ul>
