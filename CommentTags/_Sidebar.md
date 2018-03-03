@@ -1,7 +1,6 @@
 <ul>
     <li>[[&larr; Go back|Home]]</li>
     <li>[[Note-Tags|Notetags]]</li>
-    <li>Cosa</li>
     <li>[[Comment-Tags|CommentTags]] 
         <ul>
             <li>[[Event Comment-Tags|Event CommentTags]]</li>
