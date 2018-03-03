@@ -1,4 +1,8 @@
 <ul>
-<li>[[Home]]</li>
-<li>[[Note-Tags|Notetags]]</li>
+    <li>[[Home]]</li>
+    <li>Documentation
+        <ul>
+            <li>[[Note-Tags | Notetags]]</li>
+        </ul>
+    </li>
 </ul>
