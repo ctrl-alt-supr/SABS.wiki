@@ -2,7 +2,7 @@
     <li>[[Home]]</li>
     <li>Documentation
         <ul>
-            <li>[[ntt | Notetags]]</li>
+            <li>[[Note tags | Notetags]]</li>
         </ul>
     </li>
 </ul>
